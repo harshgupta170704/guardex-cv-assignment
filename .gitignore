@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+samples/
+*.mp4
+*.avi
+*.mov
+logs*/
+snapshots/
+task1_conveyor/*.json
+task1_conveyor/*_topdown.png
+task2_classical_detection/result*
+task2_classical_detection/debug/

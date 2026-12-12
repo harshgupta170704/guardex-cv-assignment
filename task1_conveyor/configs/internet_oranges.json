@@ -1,0 +1,38 @@
+{
+  "frame_size": [
+    1280,
+    720
+  ],
+  "belt_quad": [
+    [
+      230.0,
+      30.0
+    ],
+    [
+      230.0,
+      268.0
+    ],
+    [
+      1060.0,
+      268.0
+    ],
+    [
+      1060.0,
+      30.0
+    ]
+  ],
+  "belt_length_cm": 14.0,
+  "belt_width_cm": 49.0,
+  "px_per_cm": 5.0,
+  "count_line": 0.64,
+  "min_object_area_cm2": 6.0,
+  "min_object_size_cm": 2.0,
+  "stop_speed_cm_s": 0.6,
+  "fg_k": 3.5,
+  "fg_min_thresh": 9.0,
+  "track_gate_cm": 8.0,
+  "coast_seconds": 0.2,
+  "fg_mode": "colour",
+  "fg_chroma_min": 22.0,
+  "_note": "No belt in this clip. The quad is a 14 x 49 cm window on the fall path between the chute and the pile (image x 230-1060, y 30-268); travel = downward, count line at y = 182. Scale is estimated from orange size (an orange is about 7 cm across, about 120 px here), not measured."
+}

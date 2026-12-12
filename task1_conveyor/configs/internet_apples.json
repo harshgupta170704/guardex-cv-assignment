@@ -1,0 +1,49 @@
+{
+  "frame_size": [
+    600,
+    316
+  ],
+  "belt_quad": [
+    [
+      152.0,
+      300.0
+    ],
+    [
+      371.0,
+      120.0
+    ],
+    [
+      584.0,
+      120.0
+    ],
+    [
+      568.0,
+      300.0
+    ]
+  ],
+  "belt_length_cm": 40.0,
+  "belt_width_cm": 28.0,
+  "px_per_cm": 5.0,
+  "count_line": 0.3,
+  "min_object_area_cm2": 6.0,
+  "min_object_size_cm": 2.0,
+  "stop_speed_cm_s": 0.6,
+  "fg_k": 3.5,
+  "fg_min_thresh": 9.0,
+  "track_gate_cm": 4.0,
+  "coast_seconds": 0.5,
+  "fg_mode": "colour",
+  "fg_chroma_min": 22.0,
+  "split_mode": "watershed",
+  "object_size_cm": 8.0,
+  "ws_shade_sigma": 0.25,
+  "ws_shade_drop": 4.0,
+  "ws_min_sep": 0.6,
+  "ws_min_core": 0.1,
+  "ws_track_seeds": true,
+  "ws_seed_sep": 0.6,
+  "ws_snap": 0.4,
+  "ws_static_s": 2.0,
+  "count_gap": 0.5,
+  "_note": "Internet clip of an apple sorting line (600x316). The box covers the centre lane and the right lane; the scale is estimated from apple size (about 8 cm), not measured. Lanes are packed, so objects are found by colour (fg_mode colour) and touching apples are separated with a watershed (split_mode watershed)."
+}
