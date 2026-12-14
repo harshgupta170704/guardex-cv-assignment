@@ -149,11 +149,15 @@ A change of light or webcam exposure after teaching is corrected automatically (
 
 When you teach, two things happen automatically so that holding the product in your hand does not teach "skin" as part of it: colours inside the box that are much more common in the rest of the frame (the hand, whose skin is also on your face and arm) are dropped from the example's colour model, and everything outside the box at that moment (face, hair, shirt, wall) is learned as background. Without this, a box drawn around a pen stand held in a hand made the face match at score 0.77; with it, the face is not matched and the outline stays on the pen stand.
 
-Screenshots from my laptop webcam (640x480, live, 10 to 14 fps). The green fruit was taught with `2`, which is the "orange" slot in `--labels apple orange`, so it is drawn as orange:
+Screenshots from my laptop webcam (640x480, live, 10 to 14 fps, 70 to 96 ms per frame on a CPU). One apple was taught with `1` and the green fruit with `2`, which is the "orange" slot in `--labels apple orange`, so it is drawn as orange. My hand and face are in every frame and are never counted as fruit:
 
-| ![four fruit in one hand](docs/task2_live_four_fruit.jpg) | ![three fruit, fingers in front](docs/task2_live_three_fruit.jpg) | ![face rejected](docs/task2_live_face_rejected.jpg) |
-|---|---|---|
-| One apple taught with `1`, the green fruit with `2`. Three apples and the green fruit held in one hand are all found. The apple partly hidden behind another is still found, at a lower score (0.53). | Same teaching, fruit moved around. The fingers in front of the green fruit are cut out of its outline instead of being counted as fruit. | Only one apple taught. Both apples are found, and two skin patches on the face are checked and rejected (grey, "not a match"). |
+| ![three apples and a green fruit in one hand](docs/task2_webcam_1.png) | ![two apples and the green fruit, fingers in front](docs/task2_webcam_2.png) |
+|---|---|
+| apple: 3, orange: 1. Three apples and the green fruit held in one hand are all found. The apple partly hidden behind another is still found, at a lower score (0.53). | apple: 2, orange: 1. Fruit moved around; the fingers in front of the green fruit are cut out of its outline instead of being counted as fruit. |
+
+| ![two apples, face patches rejected](docs/task2_webcam_3.png) | ![one apple and one green fruit](docs/task2_webcam_4.png) |
+|---|---|
+| apple: 2. Only the apple was taught. Both apples are found, and two skin patches on the face are checked and rejected (faint grey, "not a match"). | apple: 1, orange: 1. One of each held together; the apple's outline and the green fruit's are separated even though they overlap. |
 
 It is not an "apple classifier": it finds things that look like the example it was shown. Shown a red apple, it will not call a green apple an apple. That is the point of the task: a new product, one look at it, no training.
 
